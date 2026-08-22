@@ -1,0 +1,39 @@
+Release log
+	2020/12/??
+		file list:
+		included:
+	Things to work on:
+	
+	2020/12/17
+		file list:
+			tea/programs/index.py
+			tea/programs/Tea.py
+			tea/programs/editPerson.py
+			tea/programs/editTea.py
+			tea/programs/srchResults.py
+			tea/data/teas.json
+			tea/data/people.json
+		included:
+			just bringing it up and making it work
+			redirect from old site
+----------------------------------------------------------------------------------------------------------
+Files
+	in tomargames.xyz/tea
+		programs
+			index.py
+			editPerson.py
+			editTea.py
+			srchResults.py
+			Tea.py
+		data
+			people.json
+				key is numerical sequence
+				S is key of person who first brought them to tea
+				T is base32 representation of binary tea switches
+				F is first name
+				L is last name
+			teas.json	{} of all apps in menu
+				key is string, starting with "0"
+				name is string
+				folder is string
+			
